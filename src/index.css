@@ -1,0 +1,9 @@
+#root {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: "helvetica, sans-serif";
+  background: rgb(73, 72, 77);
+  color: rgb(230, 227, 227);
+  border-radius: 8px;
+}
